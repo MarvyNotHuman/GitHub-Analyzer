@@ -33,7 +33,7 @@ Contoh:
 
 | Masalah                                        | Yang perlu dilakukan                                                                                                  |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| ZIP ditolak atau Skill tidak muncul            | Pastikan ZIP berisi satu folder bernama `github-analyzer`, dengan `SKILL.md` dan `scripts/fetch_repo.py` di dalamnya. |
+| ZIP ditolak atau Skill tidak muncul            | Pastikan `SKILL.md` dan `scripts/fetch_repo.py` ada di dalam ZIP lalu coba unggah lagi. |
 | Skill tidak digunakan                          | Pastikan Skill aktif, lalu tulis “gunakan skill github-analyzer” di chat.                                             |
 | Clone gagal (`git error`)                      | Pastikan link benar serta Python, Git, dan akses jaringan ke `github.com` tersedia di lingkungan eksekusi.            |
 | Repository privat tidak bisa diakses           | Unggah arsip repository langsung ke chat. Jangan menempelkan token ke chat.                                           |
